@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Perfumeria
+namespace Perfumeria.CapaDatos
 {
   
         public class Conexion

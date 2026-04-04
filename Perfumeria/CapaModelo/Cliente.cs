@@ -4,8 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Perfumeria
+namespace Perfumeria.CapaModelo
 {
+
     public class Cliente
     {
         public int ClienteID { get; set; }
@@ -16,5 +17,4 @@ namespace Perfumeria
         public bool Estado { get; set; }
         public DateTime FechaRegistro { get; set; }
     }
-
 }

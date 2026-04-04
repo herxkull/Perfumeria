@@ -4,10 +4,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Perfumeria
+namespace Perfumeria.CapaModelo
 {
     public class Venta
     {
+        public int ClienteID { get; set; }
         public int VentaID { get; set; }
         public DateTime FechaVenta { get; set; }
         public int UsuarioID { get; set; }
